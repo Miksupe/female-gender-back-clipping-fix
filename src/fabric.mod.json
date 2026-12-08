@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "fgm_back_clip_fix",
+  "version": "1.0.0+1.21.4",
+  "name": "FGM Back Clip Fix",
+  "description": "Keeps Wildfire's rendered model layers behind the back surface of the player torso.",
+  "environment": "client",
+  "mixins": ["fgm_back_clip_fix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "java": ">=21",
+    "minecraft": "1.21.4",
+    "wildfire_gender": "4.3.3"
+  }
+}
