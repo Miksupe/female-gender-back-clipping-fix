@@ -6,7 +6,7 @@ This issue has been reported across multiple Minecraft versions. The current bui
 
 ## Install
 
-1. Download the JAR from the [latest release](../../releases/latest).
+1. Download [the compiled JAR](https://raw.githubusercontent.com/Miksupe/female-gender-back-clipping-fix/main/fgm-back-clip-fix-1.0.0-mc1.21.4.jar).
 2. Put it in the Minecraft instance's mods folder.
 3. Keep Fabric API and Wildfire's Female Gender Mod installed.
 
